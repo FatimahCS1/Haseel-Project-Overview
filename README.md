@@ -27,7 +27,7 @@ Haseel is a project focused on addressing food loss and waste in the agricultura
 
 ---
 
-## Project Gallery
+## Haseel at a Glance
 
 ![Haseel Project](haseel.png)
 
