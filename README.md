@@ -1,26 +1,17 @@
 Haseel
 
-Towards Reducing Agricultural Food Loss
+Selected Among the Top 5 Projects in the Operational Models and Supply Chains Innovation Track at the Food Loss and Waste Hackathon, organized by Qassim University.
 
-Haseel is an ongoing project that focuses on the challenge of food loss and waste in the agricultural sector, with particular attention to farmers.
+Haseel – Towards Reducing Agricultural Food Loss
 
-The project aims to explore technology-driven approaches that support sustainability and help address this challenge.
+Haseel is a project focused on addressing food loss and waste in the agricultural sector, with particular attention to supporting farmers through technology-driven approaches.
 
-Areas of Interest
-
-- Agricultural sustainability
-- Food loss reduction
-- Digital innovation
-- Sustainable agriculture
-
-Vision
-
-Supporting a more sustainable agricultural future with less food loss and waste.
-
-Project Status
-
-Currently under development.
-
+Areas of Focus:
+- Agricultural Sustainability
+- Food Loss Reduction
+- Digital Innovation
+- Sustainable Supply Chains
+  
   Authors
 - Fatimah Alhabshi
 - Osayd Almizjaji
